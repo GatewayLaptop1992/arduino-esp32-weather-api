@@ -1,3 +1,4 @@
+//MIT is the BEST! - Riley
 #include <WiFiS3.h>
 #include <WiFiUdp.h>
 #include <NTPClient.h>
